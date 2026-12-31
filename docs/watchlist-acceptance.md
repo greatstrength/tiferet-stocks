@@ -1,6 +1,6 @@
 # TSTK1-RFP-004 Watchlist Acceptance Packet
 
-Scope: issue [#5](https://github.com/greatstrength/tiferet-stocks/issues/5), prototype implementation only. No version/dependency change, pytest retirement, tester API, history/Quotations change or release action is included. The authoritative runtime baseline is Tiferet 2.2.3 or a later 2.2 final (`tiferet>=2.2.3,<2.3`), installed in an isolated environment.
+Scope: issue [#5](https://github.com/greatstrength/tiferet-stocks/issues/5), prototype implementation only. No version/dependency change, pytest retirement, tester API, history or quote-list change or release action is included. The authoritative runtime baseline is Tiferet 2.2.3 or a later 2.2 final (`tiferet>=2.2.3,<2.3`), installed in an isolated environment.
 
 ## Decisions applied
 

@@ -22,7 +22,7 @@ aliases:
 | 1 | `SymbolAlias` with a restricted `PROVIDERS` list including `yahoo_chart`. | `tests/domain/test_symbol.py` (providers, alias construction, rejected providers) |
 | 2 | Restricted aliases collection; `apply_alias` sets `id`, only it sets `id`. | `tests/domain/test_symbol.py`, `tests/mappers/test_symbol.py` (`set_alias`, `apply_alias`, `only_apply_alias_sets_id`) |
 | 3 | Symbol subdomain only; no replacement inside `YahooChartPriceRepository`. | `tests/repos/test_symbol.py::test_symbol_repo_shares_chart_client`, `test_lookup_takes_the_id_it_is_given` |
-| 4 | `SymbolAliasService.get_aliases(provider)` keyed by provider ticker, not on `SymbolLookupService`. | `tests/interfaces/test_symbol.py` |
+| 4 | `SymbolAliasService.get_aliases(provider)` returns a list of aliases in configuration order, not collapsed by provider ticker, and is not on `SymbolLookupService`. | `tests/interfaces/test_symbol.py` |
 | 5 | YAML alias repo (missing file empty, never created, parse and access errors kept) and HTTP lookup repo that does not raise; seed includes BRK.B. | `tests/repos/test_symbol.py` (alias repo cases, 404 as failure record, recorded lookups) |
 | 6 | Lookup events: aliases first, outbound, HTTP, add and apply before the mismatch check. | `tests/events/test_symbol.py` (BRK.B get and resolve, re-keyed failures, unexpected ticker mismatch) |
 | 7 | `GetQuotes` and `GetHistory` alias outbound and answer under the canonical id. | `tests/events/test_quote.py`, `tests/events/test_history.py` (BRK.B cases and AAPL control) |
