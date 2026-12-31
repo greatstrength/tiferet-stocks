@@ -12,14 +12,15 @@ This file is the local phone book, not the process. The governing collaboration 
 |---|---|
 | Trunk branch | `main` |
 | Prototype branch | `v1.x-proto` |
-| Prototype strand active | no |
+| Build branch | `v1.x-proto-build` |
+| Prototype strand active | yes |
 | RFP id prefix | `TSTK1` |
 | RFP major | `1` |
 | Next freeze id pattern | `TSTK1-FREEZE-<nnn>` |
 
-`v1.x-proto` is the conventional prototype branch name. It is not cut yet; the Operators create it with the first prototype milestone.
+`v1.x-proto` is the prototype branch for beta releases, product testing and review; its current beta is v1.0.0b1. `v1.x-proto-build` is the build line for features needed immediately. Features that are on the build line and not yet on the prototype are marked intended in the core domain documents.
 
-`TSTK1` is this repo's id prefix: tiferet-stocks, major 1. The first RFPs are `TSTK1-RFP-001` through `TSTK1-RFP-005`.
+`TSTK1` is this repo's id prefix: tiferet-stocks, major 1. `TSTK1-RFP-001` through `TSTK1-RFP-006` are in the prototype. `TSTK1-RFP-007` through `TSTK1-RFP-010` are open.
 
 ## GitHub
 
@@ -45,3 +46,9 @@ Project #2 is the org project used by the other Tiferet libraries. It supplies t
 
 - Prototype drafting round: `vX.Y.0bN`
 - Trunk release: `vX.Y.Z`
+
+## Ownership
+
+| Role | Holder |
+|---|---|
+| SME | Ledger, since 2026-12-30, through the `tif-ai` GitHub account |
